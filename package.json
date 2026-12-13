@@ -13,11 +13,13 @@
   ],
   "license": "MIT",
   "dependencies": {
+    "better-sqlite3": "^13.2.0",
     "node-fetch": "^2.6.1",
     "node-forge": "^1.3.1",
     "pdf-merger-js": "^5.1.2",
     "pdfkit": "^0.12.3",
     "prompt-sync": "^4.1.6",
+    "snappy": "^7.4.4",
     "svg-to-pdfkit": "^0.1.8",
     "xml2js": "^0.6.2",
     "yargs": "^17.7.2",
